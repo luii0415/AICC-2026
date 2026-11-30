@@ -12,7 +12,7 @@ AICC-2026/
       ├─ components/  # 재사용 UI 컴포넌트
       ├─ layouts/     # 공통 레이아웃 (헤더/네비)
       ├─ lib/         # 유틸, 목업 데이터
-      ├─ App.tsx      # 라우트 정의
+      ├─ router.tsx   # 라우트 정의 (여기서만 관리)
       └─ index.css    # Tailwind + 디자인 토큰(@theme)
 ```
 
@@ -37,7 +37,7 @@ npm run dev      # http://localhost:5173
 ## 새 페이지 추가
 
 1. `frontend/src/pages/MyPage.tsx` 생성
-2. `frontend/src/App.tsx` 에 `<Route path="my" element={<MyPage />} />` 추가
+2. `frontend/src/router.tsx` 의 `children` 에 `{ path: 'my', Component: MyPage }` 추가
 3. 필요하면 `layouts/RootLayout.tsx` 의 `navItems` 에 메뉴 추가
 
 import 경로는 `@/` 가 `src/` 를 가리킵니다 (예: `import Button from '@/components/Button'`).
