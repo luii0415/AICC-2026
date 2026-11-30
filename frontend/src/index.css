@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* 디자인 토큰: 색/폰트는 여기서 한 번에 바꾸면 전체에 반영됩니다. */
+@theme {
+  --font-sans: 'Pretendard', system-ui, -apple-system, sans-serif;
+  --color-brand: #4f46e5;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
